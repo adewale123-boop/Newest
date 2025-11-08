@@ -1,0 +1,7 @@
+
+body { font-family: Arial, sans-serif; background: #f4f9ff; margin: 0; padding: 0; }
+header { background: #0a4aff; color: white; padding: 15px; text-align: center; }
+.container { padding: 20px; max-width: 500px; margin: auto; background: white; border-radius: 8px; }
+button { background: #0a4aff; color: white; border: none; padding: 10px; width: 100%; border-radius: 5px; margin-top: 10px; }
+input { width: 100%; padding: 10px; margin: 8px 0; border-radius: 5px; border: 1px solid #ccc; }
+.plan { border: 1px solid #ddd; padding: 10px; border-radius: 6px; margin-bottom: 10px; }

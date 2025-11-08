@@ -1,0 +1,1 @@
+Edit firebase.js config before deploy.
